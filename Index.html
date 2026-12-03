@@ -1,0 +1,1180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manoj Kumar G | Finance &amp; Business Analytics</title>
+    <meta
+      name="description"
+      content="Portfolio of Manoj Kumar G — PGDM candidate specializing in Finance & Business Analytics, Financial Modelling, Power BI, and Process Automation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      }
+      @media print {
+        body * {
+          visibility: hidden;
+        }
+        #printable-resume,
+        #printable-resume * {
+          visibility: visible;
+        }
+        #printable-resume {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          padding: 0 !important;
+          margin: 0 !important;
+          box-shadow: none !important;
+          border: none !important;
+          background: #ffffff !important;
+        }
+        .no-print {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-teal-100 selection:text-teal-900 min-h-screen flex flex-col">
+    <!-- Sticky Top Navbar -->
+    <header class="sticky top-0 z-40 bg-[#F8FAFC]/95 backdrop-blur-md border-b border-slate-200/80 no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <button
+          onclick="navigateTo('home')"
+          class="text-left font-extrabold tracking-tight text-slate-900 text-base sm:text-lg hover:text-teal-700 transition-colors shrink-0"
+        >
+          MANOJ KUMAR G
+        </button>
+
+        <nav id="desktop-nav" class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation"></nav>
+
+        <div class="hidden sm:flex items-center gap-2.5 shrink-0">
+          <button
+            onclick="openResumeModal()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-800 text-sm font-medium hover:border-teal-600 hover:text-teal-700 transition-colors shadow-sm"
+          >
+            <i data-lucide="file-text" class="w-4 h-4 text-teal-600"></i>
+            <span>Resume</span>
+          </button>
+          <button
+            onclick="navigateTo('contact')"
+            class="px-4 py-1.5 rounded-lg bg-slate-900 text-white text-sm font-medium hover:bg-slate-800 transition-colors shadow-sm"
+          >
+            Let&apos;s Connect
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 lg:hidden">
+          <button
+            onclick="openResumeModal()"
+            class="sm:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-800 text-xs font-medium"
+          >
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-teal-600"></i>
+            <span>Resume</span>
+          </button>
+          <button
+            onclick="toggleMobileMenu()"
+            aria-label="Toggle Menu"
+            class="p-2 rounded-lg text-slate-700 hover:bg-slate-200/70 transition-colors"
+          >
+            <i id="mobile-menu-icon" data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown -->
+      <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-1 shadow-lg">
+        <div id="mobile-nav-items" class="space-y-1"></div>
+        <div class="pt-2 border-t border-slate-100 flex gap-2">
+          <button
+            onclick="closeMobileMenu(); openResumeModal();"
+            class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg border border-slate-300 text-slate-800 text-sm font-medium"
+          >
+            <i data-lucide="file-text" class="w-4 h-4 text-teal-600"></i>
+            <span>View Resume</span>
+          </button>
+          <button
+            onclick="closeMobileMenu(); navigateTo('contact');"
+            class="flex-1 px-3 py-2 rounded-lg bg-slate-900 text-white text-sm font-medium text-center"
+          >
+            Let&apos;s Connect
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Page Content -->
+    <main id="app-main" class="flex-1"></main>
+
+    <!-- Bottom Page Pagination -->
+    <div id="page-pagination" class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pb-12 no-print"></div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-auto no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="space-y-1">
+          <p class="font-extrabold text-slate-900 text-sm tracking-tight">MANOJ KUMAR G</p>
+          <p class="text-xs text-slate-500">PGDM — Finance &amp; Business Analytics &bull; Bengaluru, Karnataka</p>
+        </div>
+        <div id="footer-nav" class="flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-slate-600"></div>
+        <div class="flex items-center gap-4 text-xs font-semibold text-slate-700">
+          <a href="https://www.linkedin.com/in/manoj-kumar-35938b2b8" target="_blank" rel="noopener noreferrer" class="hover:text-teal-700">LinkedIn</a>
+          <a href="mailto:manuofficial77@gmail.com" class="hover:text-teal-700">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeProjectModal()">
+      <div id="project-modal-content" class="bg-white border border-slate-200 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-xl space-y-6" onclick="event.stopPropagation()"></div>
+    </div>
+
+    <!-- Printable CV Modal -->
+    <div id="resume-modal" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 overflow-y-auto" onclick="closeResumeModal()">
+      <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200" onclick="event.stopPropagation()">
+        <div class="sticky top-0 z-10 bg-slate-900 text-white px-5 py-3.5 flex items-center justify-between gap-4 no-print">
+          <div class="text-sm font-semibold">Curriculum Vitae &mdash; MANOJ KUMAR G</div>
+          <div class="flex items-center gap-2.5">
+            <button
+              onclick="window.print()"
+              class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs sm:text-sm font-semibold transition-colors"
+            >
+              <i data-lucide="printer" class="w-4 h-4"></i>
+              <span>Print / Save as PDF</span>
+            </button>
+            <button
+              onclick="closeResumeModal()"
+              aria-label="Close resume preview"
+              class="p-1.5 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white transition-colors"
+            >
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+        <div id="printable-resume" class="p-6 sm:p-10 text-slate-900 space-y-6 text-sm"></div>
+      </div>
+    </div>
+
+    <script>
+      const DATA = {"links": {"linkedin": "https://www.linkedin.com/in/manoj-kumar-35938b2b8", "email": "mailto:manuofficial77@gmail.com", "phone": "tel:+917676849776", "videoResumeEmbed": "https://www.youtube.com/embed/6dYo92P4eV4?si=vC_TovFd5gMrBf4g", "videoResumeWatch": "https://www.youtube.com/watch?v=6dYo92P4eV4", "projects": {"finsight": "https://finsightt.ai.studio/", "starbucksPowerBI": "https://itzmegentleman.github.io/starbucks_powerbi_dashboard/", "indiaAviationBI": "https://itzmegentleman.github.io/india-aviation-bi-dashboard/", "eyProjectEverest": "https://itzmegentleman.github.io/ey-project-everest-case-study/"}, "research": {"internshipStudyDoi": "https://doi.org/10.63680/ijsate0426107.075", "genZAiInvestment": "https://itzmegentleman.github.io/ai-investment-decisions-genz-research/"}}, "profile": {"name": "MANOJ KUMAR G", "tagline": "Finance • Business Analytics • Process Automation", "headlineRole": "PGDM — Finance & Business Analytics", "location": "Bengaluru, Karnataka", "phone": "+91 7676849776", "email": "manuofficial77@gmail.com", "linkedin": "https://www.linkedin.com/in/manoj-kumar-35938b2b8", "summary": "PGDM candidate specializing in Finance and Business Analytics with a B.Com background and practical exposure to financial analysis, accounting, and data analytics. Skilled in Advanced Excel, Power BI, and process automation, with training experience at PwC Launchpad and job simulations with JPMorgan Chase and Deloitte.", "languages": [{"language": "English", "proficiency": "Fluent"}, {"language": "Kannada", "proficiency": "Fluent"}, {"language": "Hindi", "proficiency": "Fluent"}, {"language": "Telugu", "proficiency": "Mother Tongue"}]}, "navItems": [{"id": "home", "label": "Home"}, {"id": "about", "label": "About"}, {"id": "video-resume", "label": "Video Resume"}, {"id": "projects", "label": "Projects"}, {"id": "experience", "label": "Experience"}, {"id": "skills", "label": "Skills"}, {"id": "achievements", "label": "Achievements"}, {"id": "contact", "label": "Contact"}], "projects": [{"id": "finsight", "title": "FinSight — FP&A and Financial Analysis Platform", "subtitle": "Automated 3-Statement Modelling, DCF Valuation & Financial Intelligence", "category": "Financial Modelling & Strategy", "period": "2026", "summary": "Built a web-based financial analysis and FP&A workstation designed to automate 3-statement financial modelling, forecasting and budgeting, DCF valuation, WACC calculations, and balance-sheet integrity checks.", "highlights": ["Automated 3-statement financial modelling with integrated income statement, balance sheet, and cash flow linkages.", "Engineered valuation modules supporting Discounted Cash Flow (DCF), WACC computation, sensitivity scenarios, and multi-company ratio analysis.", "Structured live analytical workspaces and financial performance reports for corporate case studies including Jet Airways and Vodafone Idea."], "tools": ["Financial Modelling", "DCF & WACC", "3-Statement Analysis", "FP&A", "Ratio Analysis"], "liveUrl": "https://finsightt.ai.studio/", "liveLabel": "Launch FinSight Platform", "metrics": [{"label": "Core Engine", "value": "3-Statement & DCF"}, {"label": "Modules", "value": "Valuation, Ratio & Audit"}]}, {"id": "starbucks-powerbi", "title": "Starbucks India — Power BI Dashboard", "subtitle": "Retail Revenue, Store Operations & Category Performance Analytics", "category": "Business Intelligence", "period": "2026", "summary": "Analysed sales performance, transaction volume, store operations, and product category distribution across Starbucks India outlets using Power BI and DAX.", "highlights": ["Tracked headline retail KPIs across 502 stores including ₹1,367 Cr (13,67,00,00,000) in total revenue, 3.61 Cr+ transactions, and ₹378.01 average order value.", "Built interactive category breakdowns across Hot Coffee, Frappuccino, Food, Tea, Cold Brew, Milkshake, and Refreshers.", "Designed monthly sales volume tracking with dynamic Year and Month slicers for executive drill-down."], "tools": ["Power BI", "DAX", "Data Modelling", "KPI Reporting", "Retail Analytics"], "liveUrl": "https://itzmegentleman.github.io/starbucks_powerbi_dashboard/", "liveLabel": "Open Live Dashboard", "metrics": [{"label": "Total Revenue Tracked", "value": "₹1,367 Cr"}, {"label": "Stores Analysed", "value": "502 Stores"}, {"label": "Avg Order Value", "value": "₹378.01"}]}, {"id": "india-aviation-bi", "title": "India Aviation — Business Intelligence Dashboard", "subtitle": "Aviation Sector Traffic, Carrier Share & Operational Benchmarking", "category": "Business Intelligence", "period": "2026", "summary": "Developed an interactive Business Intelligence dashboard analyzing Indian aviation sector dynamics, airline operational performance, and passenger traffic trends.", "highlights": ["Visualized domestic and sector-level aviation performance indicators to compare carrier market positioning and capacity utilization.", "Structured interactive filters and trend views for clear, decision-ready operational analysis."], "tools": ["Power BI", "Business Intelligence", "Data Visualization", "Sector Analysis"], "liveUrl": "https://itzmegentleman.github.io/india-aviation-bi-dashboard/", "liveLabel": "Open Live Dashboard", "metrics": []}, {"id": "ey-project-everest", "title": "EY Project Everest — Strategic Case Study", "subtitle": "Corporate Restructuring, Governance & Strategic Evaluation", "category": "Financial Modelling & Strategy", "period": "2026", "summary": "Authored an interactive editorial and financial case study examining EY’s Project Everest restructuring initiative, strategic rationale, and execution challenges.", "highlights": ["Evaluated the structural mechanics of separating audit and advisory practices alongside regulatory and partner-governance implications.", "Synthesized key strategic, financial, and stakeholder alignment lessons for large professional services partnerships."], "tools": ["Corporate Strategy", "Business Case Analysis", "Governance", "Financial Advisory"], "liveUrl": "https://itzmegentleman.github.io/ey-project-everest-case-study/", "liveLabel": "Read Case Study", "metrics": []}, {"id": "jpmorgan-ib-simulation", "title": "JPMorgan Chase — Investment Banking Job Simulation", "subtitle": "M&A Target Screening, DCF Valuation & Client Auction Brief (Forage)", "category": "Financial Modelling & Strategy", "period": "Completed Dec 14, 2025", "summary": "Completed JPMorgan Chase’s Investment Banking Job Simulation on Forage, executing end-to-end M&A target evaluation, scenario-adjusted DCF valuation, and client advisory documentation.", "highlights": ["Identified an ideal M&A acquisition target for a client based on a rigorous assessment of strategic fit and financial criteria.", "Constructed a Discounted Cash Flow (DCF) model to determine target valuation and stress-tested assumptions for a competing bid and supply chain interruption.", "Created a 2-page executive client brief containing a detailed company profile and a summary of the auction process."], "tools": ["M&A Analysis", "DCF Valuation", "Sensitivity Analysis", "Financial Statement Analysis", "Executive Reporting"], "metrics": [{"label": "Deliverable", "value": "DCF Model & 2-Pager"}, {"label": "Scenarios", "value": "Competitor Bid & Supply Chain"}]}, {"id": "deloitte-data-analytics", "title": "Deloitte Australia — Data Analytics Job Simulation", "subtitle": "Forensic Data Classification & Power BI Executive Reporting (Forage)", "category": "Business Intelligence", "period": "Completed May 6, 2026", "summary": "Completed Deloitte Australia’s Data Analytics and Forensic Technology simulation, analyzing 10,000+ records and delivering interactive Power BI reporting and Excel-based classification.", "highlights": ["Analysed 10,000+ transactional and operational records to investigate anomalies and business performance patterns.", "Built an interactive Power BI dashboard to visualize key operational metrics, segment trends, and forensic findings.", "Used Advanced Excel to classify multi-variable datasets and synthesize clear, evidence-backed business conclusions."], "tools": ["Power BI", "Advanced Excel", "Forensic Technology", "Data Classification", "Trend Analysis"], "metrics": [{"label": "Dataset Volume", "value": "10,000+ Records"}, {"label": "Reporting Stack", "value": "Power BI & Excel"}]}, {"id": "hr-workflow-automation", "title": "HR Workflow Automation", "subtitle": "Automated Resume Screening Pipeline with Python, GPT API & n8n", "category": "Automation & Marketing", "period": "2025 – 2026", "summary": "Engineered an automated resume screening and candidate evaluation workflow connecting Python scripts, GPT API structured extraction, and n8n orchestration.", "highlights": ["Automated document parsing, skill matching, and structured candidate scoring to eliminate repetitive manual screening steps.", "Reduced manual screening effort by 50% while maintaining consistent evaluation criteria across candidate profiles."], "tools": ["Python", "GPT API", "n8n Workflow Automation", "Prompt Engineering", "Process Automation"], "metrics": [{"label": "Efficiency Gain", "value": "50% Effort Reduced"}]}, {"id": "agastya-digital-marketing", "title": "Digital Marketing & Brand Building — Agastya Holistic Wellbeing", "subtitle": "Lead Generation Campaigns, Paid Ads & Brand Visibility (Freelance)", "category": "Automation & Marketing", "period": "Freelance", "summary": "Planned and executed digital marketing, paid lead-generation campaigns, and brand-building initiatives for Agastya Holistic Wellbeing.", "highlights": ["Designed, launched, and managed 4 targeted lead-generation ad campaigns to capture prospective client inquiries.", "Executed content promotion and brand-building activities to strengthen online visibility and audience engagement."], "tools": ["Lead Generation Ads", "Campaign Management", "Brand Building", "Content Promotion", "Digital Analytics"], "metrics": [{"label": "Campaigns Executed", "value": "4 Lead Campaigns"}]}], "experiences": [{"id": "pwc-launchpad", "role": "PwC Launchpad — Practical Training Programme", "organization": "PwC Acceleration Center India", "location": "India", "period": "Jan 2026 – Apr 2026", "certificateNote": "Certificate of Participation issued 05 June 2026", "highlights": ["Completed 120+ hours of structured practical training covering US Taxation (Form 1040, W-2), Microsoft Office, and corporate soft skills.", "Successfully cleared all 4 programme evaluation rounds and earned official PwC certification in US Taxation and Soft Skills."], "skills": ["US Taxation (1040, W-2)", "Tax Compliance", "Microsoft Office", "Professional Communication"]}, {"id": "tax-assistant-intern", "role": "Tax Assistant Intern", "organization": "C.S. Shanmukhachari — Income Tax & VAT Tax Consultant", "location": "Manvi, Dist. Raichur, Karnataka", "period": "11 Mar 2025 – 28 May 2025", "certificateNote": "Internship Completion Certificate verified by C.S. Shanmukhachari, Tax Practitioner", "highlights": ["Assisted with Income Tax Return (ITR) and GST return filing for 5+ client accounts using Tally Prime.", "Supported tax compliance, bookkeeping, ledger verification, client file documentation, and day-to-day audit activities under qualified tax practitioners."], "skills": ["GST Return Filing", "ITR Filing", "Tally Prime", "Bookkeeping", "Ledger Verification", "Audit Support"]}], "education": [{"degree": "Post Graduate Diploma in Management (PGDM)", "institution": "Dayananda Sagar Business School", "location": "Bengaluru, Karnataka", "period": "2025 – 2027", "score": "CGPA: 8.7 (Till Date)", "focus": "Specialization in Finance and Business Analytics"}, {"degree": "Bachelor of Commerce (B.Com)", "institution": "Loyola Degree College", "location": "Manvi, Karnataka", "period": "2022 – 2025", "score": "CGPA: 8.9", "focus": "Accounting, Taxation, Corporate Finance & Commerce"}], "certifications": [{"title": "Tax Launchpad Program (US Taxation & Soft Skills)", "issuer": "PwC Acceleration Center India", "detail": "120+ Hours • Completed 05 June 2026"}, {"title": "Power BI", "issuer": "Simplilearn"}, {"title": "Advanced MS Excel", "issuer": "Swasthik Consultancy"}, {"title": "Python and SQL for Business Application", "issuer": "Certification"}, {"title": "SPSS Statistical Analysis & Data Analysis", "issuer": "Certification"}, {"title": "Agentic AI", "issuer": "Capabl"}, {"title": "Life Skill Management", "issuer": "Certification"}], "researchPapers": [{"title": "A Comparative Study on Physical Internship Vs Digital Internship and Their Impact on Interns Skill Development in IT Sector at Bangalore", "venue": "Published Research Paper (IJSATE)", "linkLabel": "DOI: 10.63680/ijsate0426107.075", "url": "https://doi.org/10.63680/ijsate0426107.075"}, {"title": "A Study on The Impact of Artificial Intelligence on Investment Decisions Among Generation Z Investors in Bangalore", "venue": "Empirical Research Study", "linkLabel": "View Research Publication", "url": "https://itzmegentleman.github.io/ai-investment-decisions-genz-research/"}], "viaStrengths": [{"rank": 1, "name": "Humor", "virtue": "Transcendence", "description": "Bringing smiles to other people, seeing the light side in situations, and fostering positive team energy."}, {"rank": 2, "name": "Curiosity", "virtue": "Wisdom", "description": "Taking an active interest in ongoing learning, finding analytical subjects fascinating, and exploring new ideas."}, {"rank": 3, "name": "Appreciation of Beauty & Excellence", "virtue": "Transcendence", "description": "Noticing and valuing high-craft execution and skilled performance across finance, data, and everyday life."}, {"rank": 4, "name": "Self-Regulation", "virtue": "Temperance", "description": "Regulating focus, emotions, and discipline consistently under deadlines and analytical workloads."}, {"rank": 5, "name": "Teamwork", "virtue": "Justice", "description": "Working collaboratively as a dependable group member, staying loyal to shared goals, and doing one’s share."}, {"rank": 6, "name": "Honesty", "virtue": "Courage", "description": "Presenting oneself genuinely without pretense and taking clear responsibility for actions and commitments."}, {"rank": 7, "name": "Spirituality", "virtue": "Transcendence", "description": "Holding coherent beliefs about purpose and meaning that ground conduct and perspective."}, {"rank": 8, "name": "Creativity", "virtue": "Wisdom", "description": "Conceptualizing novel, practical ways to structure models, workflows, and business solutions."}, {"rank": 9, "name": "Gratitude", "virtue": "Transcendence", "description": "Being aware of and thankful for mentorship, opportunities, and positive outcomes."}, {"rank": 10, "name": "Forgiveness", "virtue": "Temperance", "description": "Accepting human shortcomings constructively and moving forward without holding grudges."}, {"rank": 11, "name": "Humility", "virtue": "Temperance", "description": "Letting work and accomplishments speak for themselves while remaining grounded and coachable."}, {"rank": 12, "name": "Leadership", "virtue": "Justice", "description": "Organizing group initiatives, maintaining strong team relationships, and guiding teams to deliver."}, {"rank": 13, "name": "Zest", "virtue": "Courage", "description": "Approaching projects and challenges with genuine energy, commitment, and wholehearted effort."}, {"rank": 14, "name": "Love", "virtue": "Humanity", "description": "Valuing close, reciprocal relationships built on mutual trust and support."}, {"rank": 15, "name": "Love of Learning", "virtue": "Wisdom", "description": "Systematically mastering new technical skills, financial frameworks, and analytical tools."}, {"rank": 16, "name": "Perseverance", "virtue": "Courage", "description": "Finishing what is started, pushing through complexity, and delivering complete outcomes."}, {"rank": 17, "name": "Hope", "virtue": "Transcendence", "description": "Maintaining an optimistic, forward-looking mindset and working steadily toward future goals."}, {"rank": 18, "name": "Judgment", "virtue": "Wisdom", "description": "Examining problems from all sides, weighing evidence objectively, and avoiding premature conclusions."}, {"rank": 19, "name": "Prudence", "virtue": "Temperance", "description": "Making careful, well-considered choices and managing operational and analytical risk."}, {"rank": 20, "name": "Kindness", "virtue": "Humanity", "description": "Supporting peers and colleagues generously through practical help and consideration."}, {"rank": 21, "name": "Fairness", "virtue": "Justice", "description": "Treating every person equitably without personal bias and giving everyone a fair opportunity."}, {"rank": 22, "name": "Perspective", "virtue": "Wisdom", "description": "Seeing the bigger strategic picture and offering clear, sensible counsel to peers."}, {"rank": 23, "name": "Bravery", "virtue": "Courage", "description": "Stepping up to difficult challenges, speaking up with integrity, and acting on conviction."}, {"rank": 24, "name": "Social Intelligence", "virtue": "Humanity", "description": "Reading interpersonal dynamics effectively and adapting communication to diverse stakeholders."}], "skillGroups": [{"category": "Finance & Accounting", "description": "Corporate financial analysis, valuation, taxation, and ledger compliance.", "skills": ["Financial Analysis", "Financial Statement Analysis", "3-Statement Modelling", "DCF & WACC Valuation", "US Taxation (1040, W-2)", "Tax Compliance", "GST & ITR Filing", "Tally Prime"]}, {"category": "Data Analytics & Reporting", "description": "Business intelligence dashboards, data cleansing, and management reporting.", "skills": ["Advanced Excel", "VLOOKUP & Pivot Tables", "Power BI", "DAX", "Dashboard Development", "Data Cleaning", "Data Visualization", "MIS Reporting"]}, {"category": "Technical & Automation", "description": "Querying, statistical analysis, and workflow automation pipelines.", "skills": ["SQL", "Python", "SPSS", "AI Automation", "n8n Workflow Automation", "Agentic & Generative AI", "Prompt Engineering"]}, {"category": "Business & Professional", "description": "Structured problem-solving, case analysis, and cross-functional execution.", "skills": ["Analytical Thinking", "Problem-Solving", "Process Improvement", "Business Case Analysis", "Attention to Detail", "Stakeholder Communication", "Team Collaboration"]}], "achievements": [{"title": "Winner — Synergy 2025 Business Pitch Competition", "organization": "Don Bosco College", "year": "2025", "category": "Competition", "description": "Awarded First Place for conceptualizing and pitching an innovative startup business proposal before an evaluation panel."}, {"title": "Intercollegiate Management Fest Coordination & Leadership", "organization": "Dayananda Sagar Business School (DSBS)", "year": "2025 – 2026", "category": "Leadership", "description": "Coordinated and managed event planning, team coordination, and operational execution across Udyam Utsav 2026, Vimarsha International Conference 2025, and DSBS Mandi 2026."}, {"title": "Community Social Research Lead — Social Analysis Programme", "organization": "Indian Social Institute", "year": "2025", "category": "Leadership", "description": "Led a multidisciplinary team comprising social workers, government officials, and social activists to conduct field-based community social research and analysis."}, {"title": "Published Research: Physical vs. Digital Internships in IT Sector", "organization": "International Journal of Science, Architecture, Technology & Environment (IJSATE)", "year": "2026", "category": "Research", "description": "Authored a comparative empirical study evaluating physical versus digital internship models and their impact on intern skill development in Bengaluru.", "link": {"label": "View DOI Publication", "url": "https://doi.org/10.63680/ijsate0426107.075"}}, {"title": "Published Research: AI Impact on Gen-Z Investment Decisions", "organization": "Empirical Finance Research Study (Bengaluru)", "year": "2026", "category": "Research", "description": "Investigated how artificial intelligence tools influence investment behaviour and decision-making among Generation Z investors in Bengaluru.", "link": {"label": "Read Research Study", "url": "https://itzmegentleman.github.io/ai-investment-decisions-genz-research/"}}]};
+
+      const state = {
+        currentPage: 'home',
+        selectedCategory: 'All',
+        showAllStrengths: false,
+        mobileOpen: false,
+      };
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#039;');
+      }
+
+      function getRouteFromHash() {
+        const hash = window.location.hash.replace('#/', '').replace('#', '');
+        return DATA.navItems.some((n) => n.id === hash) ? hash : 'home';
+      }
+
+      function navigateTo(page) {
+        state.currentPage = page;
+        window.location.hash = page === 'home' ? '' : '#/' + page;
+        renderApp();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function toggleMobileMenu() {
+        state.mobileOpen = !state.mobileOpen;
+        const drawer = document.getElementById('mobile-nav-drawer');
+        drawer.classList.toggle('hidden', !state.mobileOpen);
+      }
+
+      function closeMobileMenu() {
+        state.mobileOpen = false;
+        document.getElementById('mobile-nav-drawer').classList.add('hidden');
+      }
+
+      function renderNav() {
+        const desktopNav = document.getElementById('desktop-nav');
+        const mobileNavItems = document.getElementById('mobile-nav-items');
+        const footerNav = document.getElementById('footer-nav');
+
+        desktopNav.innerHTML = DATA.navItems
+          .map((item) => {
+            const active = state.currentPage === item.id;
+            return `<button onclick="navigateTo('${item.id}')" class="px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all ${
+              active
+                ? 'bg-slate-900 text-white shadow-sm'
+                : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/60'
+            }">${escapeHtml(item.label)}</button>`;
+          })
+          .join('');
+
+        mobileNavItems.innerHTML = DATA.navItems
+          .map((item) => {
+            const active = state.currentPage === item.id;
+            return `<button onclick="closeMobileMenu(); navigateTo('${item.id}')" class="w-full text-left px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+              active ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-slate-100'
+            }">${escapeHtml(item.label)}</button>`;
+          })
+          .join('');
+
+        footerNav.innerHTML = DATA.navItems
+          .map(
+            (item) =>
+              `<button onclick="navigateTo('${item.id}')" class="hover:text-teal-700 transition-colors">${escapeHtml(
+                item.label
+              )}</button>`
+          )
+          .join('');
+      }
+
+      function renderHome() {
+        const featured = DATA.projects.slice(0, 4);
+        return `
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 space-y-16">
+            <section class="max-w-4xl space-y-6">
+              <p class="text-xs sm:text-sm font-semibold tracking-widest uppercase text-slate-500 font-mono">
+                ${escapeHtml(DATA.profile.headlineRole)} &bull; ${escapeHtml(DATA.profile.location)}
+              </p>
+              <div class="space-y-3">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900">
+                  ${escapeHtml(DATA.profile.name)}
+                </h1>
+                <p class="text-xl sm:text-2xl font-semibold text-teal-700">
+                  ${escapeHtml(DATA.profile.tagline)}
+                </p>
+              </div>
+              <blockquote class="border-l-4 border-teal-600 pl-4 sm:pl-5 py-1 text-base sm:text-lg text-slate-700 leading-relaxed max-w-3xl">
+                ${escapeHtml(DATA.profile.summary)}
+              </blockquote>
+              <div class="pt-2 flex flex-wrap items-center gap-3.5">
+                <button onclick="navigateTo('projects')" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors shadow-sm">
+                  <span>Explore Projects</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+                <button onclick="navigateTo('video-resume')" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-teal-50 text-teal-800 border border-teal-200 text-sm font-semibold hover:bg-teal-100 transition-colors">
+                  <i data-lucide="play" class="w-4 h-4 fill-teal-700 text-teal-700"></i>
+                  <span>Watch Video Resume</span>
+                </button>
+                <button onclick="openResumeModal()" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-slate-800 border border-slate-300 text-sm font-semibold hover:border-slate-400 hover:bg-slate-50 transition-colors">
+                  <i data-lucide="file-text" class="w-4 h-4 text-slate-600"></i>
+                  <span>Printable CV</span>
+                </button>
+              </div>
+            </section>
+
+            <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-3">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700">
+                  <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-mono uppercase tracking-wider text-slate-400">Academic Foundation</p>
+                  <h2 class="text-base font-bold text-slate-900 mt-1">PGDM (8.7 CGPA) &amp; B.Com (8.9 CGPA)</h2>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Pursuing PGDM in Finance &amp; Business Analytics at Dayananda Sagar Business School, Bengaluru, following a B.Com from Loyola Degree College.
+                </p>
+              </div>
+
+              <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-3">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700">
+                  <i data-lucide="briefcase" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-mono uppercase tracking-wider text-slate-400">Practical Exposure</p>
+                  <h2 class="text-base font-bold text-slate-900 mt-1">PwC Launchpad &amp; Tax Internship</h2>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  120+ hours of PwC training in US Taxation (1040, W-2) &amp; soft skills, plus hands-on GST, ITR filing, and Tally Prime bookkeeping experience.
+                </p>
+              </div>
+
+              <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-3">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700">
+                  <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-mono uppercase tracking-wider text-slate-400">Applied Work</p>
+                  <h2 class="text-base font-bold text-slate-900 mt-1">FP&amp;A Modelling &amp; Power BI</h2>
+                </div>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Built the FinSight 3-statement &amp; DCF platform, interactive Power BI dashboards, and completed JPMorgan Chase &amp; Deloitte simulations.
+                </p>
+              </div>
+            </section>
+
+            <section class="space-y-6">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-slate-200 pb-4">
+                <div>
+                  <p class="text-xs font-mono uppercase tracking-wider text-teal-700 font-semibold">Selected Live Deployments</p>
+                  <h2 class="text-2xl font-bold text-slate-900 mt-1">Platforms, Dashboards &amp; Case Studies</h2>
+                </div>
+                <button onclick="navigateTo('projects')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 hover:text-teal-800">
+                  <span>View all 8 projects</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                ${featured
+                  .map(
+                    (p) => `
+                  <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:border-teal-500/60 transition-all flex flex-col justify-between gap-4">
+                    <div class="space-y-2">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-medium px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700">${escapeHtml(p.category)}</span>
+                        <span class="text-xs font-mono text-slate-400">${escapeHtml(p.period)}</span>
+                      </div>
+                      <h3 class="text-lg font-bold text-slate-900">${escapeHtml(p.title)}</h3>
+                      <p class="text-sm text-slate-600 leading-relaxed">${escapeHtml(p.summary)}</p>
+                    </div>
+                    <div class="pt-2 flex items-center justify-between border-t border-slate-100">
+                      <div class="flex flex-wrap gap-1.5">
+                        ${p.tools
+                          .slice(0, 3)
+                          .map((t) => `<span class="text-xs px-2 py-0.5 rounded bg-slate-50 text-slate-600 border border-slate-200/80">${escapeHtml(t)}</span>`)
+                          .join('')}
+                      </div>
+                      ${
+                        p.liveUrl
+                          ? `<a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:text-teal-800 shrink-0"><span>Open</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>`
+                          : ''
+                      }
+                    </div>
+                  </div>
+                `
+                  )
+                  .join('')}
+              </div>
+            </section>
+          </div>
+        `;
+      }
+
+      function toggleStrengths() {
+        state.showAllStrengths = !state.showAllStrengths;
+        renderApp();
+      }
+
+      function renderAbout() {
+        const strengths = state.showAllStrengths ? DATA.viaStrengths : DATA.viaStrengths.slice(0, 5);
+        return `
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-14">
+            <section class="max-w-4xl space-y-4">
+              <p class="text-xs font-mono uppercase tracking-widest text-teal-700 font-semibold">About Me &amp; Academic Profile</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Grounded in Commerce, Finance &amp; Empirical Analytics</h1>
+              <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                ${escapeHtml(DATA.profile.summary)} Based in ${escapeHtml(DATA.profile.location)}, I combine foundational accounting and taxation knowledge with modern financial modelling, Power BI reporting, and workflow automation.
+              </p>
+              <div class="pt-2 flex flex-wrap items-center gap-2.5">
+                <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500 mr-1">
+                  <i data-lucide="languages" class="w-4 h-4 text-teal-600"></i>
+                  <span>Languages:</span>
+                </span>
+                ${DATA.profile.languages
+                  .map(
+                    (l) =>
+                      `<span class="text-xs font-medium px-3 py-1 rounded-full bg-white border border-slate-200 text-slate-700">${escapeHtml(
+                        l.language
+                      )} <span class="text-slate-400">(${escapeHtml(l.proficiency)})</span></span>`
+                  )
+                  .join('')}
+              </div>
+            </section>
+
+            <section class="space-y-5">
+              <div class="flex items-center gap-2.5">
+                <i data-lucide="graduation-cap" class="w-5 h-5 text-teal-700"></i>
+                <h2 class="text-2xl font-bold text-slate-900">Education</h2>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                ${DATA.education
+                  .map(
+                    (edu) => `
+                  <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-3">
+                    <div class="flex items-start justify-between gap-3">
+                      <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded-md bg-teal-50 text-teal-800 border border-teal-100">${escapeHtml(edu.period)}</span>
+                      <span class="text-sm font-bold text-slate-900 bg-slate-100 px-3 py-1 rounded-md">${escapeHtml(edu.score)}</span>
+                    </div>
+                    <div>
+                      <h3 class="text-lg font-bold text-slate-900">${escapeHtml(edu.degree)}</h3>
+                      <p class="text-sm font-medium text-teal-700 mt-0.5">${escapeHtml(edu.institution)} &bull; ${escapeHtml(edu.location)}</p>
+                    </div>
+                    <p class="text-sm text-slate-600">${escapeHtml(edu.focus)}</p>
+                  </div>
+                `
+                  )
+                  .join('')}
+              </div>
+            </section>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <section class="space-y-5">
+                <div class="flex items-center gap-2.5">
+                  <i data-lucide="award" class="w-5 h-5 text-teal-700"></i>
+                  <h2 class="text-2xl font-bold text-slate-900">Certifications</h2>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl divide-y divide-slate-100 shadow-sm">
+                  ${DATA.certifications
+                    .map(
+                      (c) => `
+                    <div class="p-4 sm:p-5 flex items-start justify-between gap-4">
+                      <div>
+                        <h3 class="text-sm sm:text-base font-semibold text-slate-900">${escapeHtml(c.title)}</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 mt-0.5">${escapeHtml(c.issuer)}${c.detail ? ' • ' + escapeHtml(c.detail) : ''}</p>
+                      </div>
+                      <i data-lucide="shield-check" class="w-4 h-4 text-teal-600 shrink-0 mt-1"></i>
+                    </div>
+                  `
+                    )
+                    .join('')}
+                </div>
+              </section>
+
+              <section class="space-y-5">
+                <div class="flex items-center gap-2.5">
+                  <i data-lucide="book-open" class="w-5 h-5 text-teal-700"></i>
+                  <h2 class="text-2xl font-bold text-slate-900">Published Research Papers</h2>
+                </div>
+                <div class="space-y-4">
+                  ${DATA.researchPapers
+                    .map(
+                      (paper, idx) => `
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-3">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-mono font-semibold text-teal-700">PAPER 0${idx + 1}</span>
+                        <span class="text-xs text-slate-500">${escapeHtml(paper.venue)}</span>
+                      </div>
+                      <h3 class="text-base font-bold text-slate-900 leading-snug">${escapeHtml(paper.title)}</h3>
+                      <a href="${escapeHtml(paper.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 hover:text-teal-800">
+                        <span>${escapeHtml(paper.linkLabel)}</span>
+                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                      </a>
+                    </div>
+                  `
+                    )
+                    .join('')}
+                </div>
+              </section>
+            </div>
+
+            <section class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-6">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+                <div class="space-y-1">
+                  <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-teal-700 font-semibold">
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    <span>VIA Institute on Character &bull; Verified Assessment (12/03/2026)</span>
+                  </div>
+                  <h2 class="text-2xl font-bold text-slate-900">Character Strengths Profile</h2>
+                  <p class="text-sm text-slate-600">Top 5 signature strengths and full 24-strength ranking reflecting work ethic, collaboration, and analytical discipline.</p>
+                </div>
+                <button onclick="toggleStrengths()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-slate-300 bg-slate-50 text-slate-800 text-sm font-semibold hover:bg-slate-100 transition-colors shrink-0 self-start sm:self-auto">
+                  <span>${state.showAllStrengths ? 'Show Top 5 Only' : 'View All 24 Strengths'}</span>
+                  <i data-lucide="${state.showAllStrengths ? 'chevron-up' : 'chevron-down'}" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                ${strengths
+                  .map((item) => {
+                    const isTop5 = item.rank <= 5;
+                    return `
+                    <div class="rounded-xl p-4 border ${isTop5 ? 'bg-teal-50/40 border-teal-200/80' : 'bg-slate-50/70 border-slate-200/80'}">
+                      <div class="flex items-center justify-between gap-2 mb-1.5">
+                        <span class="text-xs font-mono font-bold text-teal-700">#${item.rank} ${isTop5 ? '• TOP 5' : ''}</span>
+                        <span class="text-[11px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-600">${escapeHtml(item.virtue)}</span>
+                      </div>
+                      <h3 class="text-base font-bold text-slate-900">${escapeHtml(item.name)}</h3>
+                      <p class="text-xs text-slate-600 leading-relaxed mt-1">${escapeHtml(item.description)}</p>
+                    </div>
+                  `;
+                  })
+                  .join('')}
+              </div>
+            </section>
+          </div>
+        `;
+      }
+
+      function renderVideoResume() {
+        return `
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+            <div class="space-y-3">
+              <p class="text-xs font-mono uppercase tracking-widest text-teal-700 font-semibold">Executive Introduction</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Video Resume</h1>
+              <p class="text-base text-slate-600 max-w-3xl leading-relaxed">
+                A concise overview of my academic journey in Commerce and PGDM (Finance &amp; Business Analytics), practical taxation internship, PwC Launchpad training, and hands-on financial modelling and Power BI projects.
+              </p>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-3 sm:p-4 shadow-sm">
+              <div class="relative w-full overflow-hidden rounded-xl bg-slate-900 aspect-video">
+                <iframe
+                  class="absolute inset-0 w-full h-full"
+                  src="${escapeHtml(DATA.links.videoResumeEmbed)}"
+                  title="Manoj Kumar G — Video Resume"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="pt-4 px-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-2 text-sm text-slate-600">
+                  <i data-lucide="play-circle" class="w-4 h-4 text-teal-600 shrink-0"></i>
+                  <span><strong class="text-slate-900">${escapeHtml(DATA.profile.name)}</strong> &mdash; ${escapeHtml(DATA.profile.headlineRole)}</span>
+                </div>
+                <a href="${escapeHtml(DATA.links.videoResumeWatch)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 hover:text-teal-800">
+                  <span>Watch on YouTube</span>
+                  <i data-lucide="external-link" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h2 class="text-base font-bold text-slate-900">Review Full Credentials &amp; Live Work</h2>
+                <p class="text-sm text-slate-600 mt-0.5">Open the printable CV or explore live financial modelling and Power BI deployments.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <button onclick="openResumeModal()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-800 text-sm font-semibold hover:bg-slate-50 transition-colors">
+                  <i data-lucide="file-text" class="w-4 h-4 text-teal-600"></i>
+                  <span>Printable CV</span>
+                </button>
+                <button onclick="navigateTo('projects')" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors">
+                  <span>Explore Projects</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function setProjectCategory(cat) {
+        state.selectedCategory = cat;
+        renderApp();
+      }
+
+      function openProjectModal(id) {
+        const p = DATA.projects.find((item) => item.id === id);
+        if (!p) return;
+        const container = document.getElementById('project-modal-content');
+        container.innerHTML = `
+          <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-4">
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-teal-50 text-teal-800 border border-teal-100">${escapeHtml(p.category)}</span>
+                <span class="text-xs font-mono text-slate-500">${escapeHtml(p.period)}</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-bold text-slate-900 pt-1">${escapeHtml(p.title)}</h2>
+              <p class="text-sm text-slate-500">${escapeHtml(p.subtitle)}</p>
+            </div>
+            <button onclick="closeProjectModal()" aria-label="Close modal" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-slate-900 transition-colors">
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+          ${
+            p.metrics && p.metrics.length
+              ? `<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">${p.metrics
+                  .map(
+                    (m) =>
+                      `<div class="bg-slate-50 border border-slate-200/80 rounded-xl p-3"><p class="text-xs text-slate-500">${escapeHtml(
+                        m.label
+                      )}</p><p class="text-sm sm:text-base font-bold text-slate-900 mt-0.5">${escapeHtml(m.value)}</p></div>`
+                  )
+                  .join('')}</div>`
+              : ''
+          }
+          <div class="space-y-2">
+            <h3 class="text-xs font-mono uppercase tracking-wider text-slate-500 font-semibold">Overview</h3>
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">${escapeHtml(p.summary)}</p>
+          </div>
+          <div class="space-y-3">
+            <h3 class="text-xs font-mono uppercase tracking-wider text-slate-500 font-semibold">Key Execution &amp; Deliverables</h3>
+            <ul class="space-y-2.5">
+              ${p.highlights
+                .map(
+                  (h) =>
+                    `<li class="flex items-start gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i><span class="leading-relaxed">${escapeHtml(
+                      h
+                    )}</span></li>`
+                )
+                .join('')}
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-xs font-mono uppercase tracking-wider text-slate-500 font-semibold">Tools &amp; Competencies</h3>
+            <div class="flex flex-wrap gap-2">
+              ${p.tools.map((t) => `<span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-100 text-slate-700">${escapeHtml(t)}</span>`).join('')}
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-end gap-3">
+            <button onclick="closeProjectModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-medium hover:bg-slate-50">Close</button>
+            ${
+              p.liveUrl
+                ? `<a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors"><span>${escapeHtml(
+                    p.liveLabel || 'Open Live Project'
+                  )}</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>`
+                : ''
+            }
+          </div>
+        `;
+        document.getElementById('project-modal').classList.remove('hidden');
+        lucide.createIcons();
+      }
+
+      function closeProjectModal() {
+        document.getElementById('project-modal').classList.add('hidden');
+      }
+
+      function renderProjects() {
+        const categories = ['All', 'Financial Modelling & Strategy', 'Business Intelligence', 'Automation & Marketing'];
+        const filtered =
+          state.selectedCategory === 'All'
+            ? DATA.projects
+            : DATA.projects.filter((p) => p.category === state.selectedCategory);
+
+        return `
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+            <div class="space-y-3 max-w-3xl">
+              <p class="text-xs font-mono uppercase tracking-widest text-teal-700 font-semibold">Applied Finance, BI &amp; Automation Work</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Projects &amp; Case Studies</h1>
+              <p class="text-base text-slate-600 leading-relaxed">
+                Practical financial modelling platforms, Power BI dashboards, corporate strategy case studies, job simulations, and workflow automations.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              ${categories
+                .map((cat) => {
+                  const active = state.selectedCategory === cat;
+                  return `<button onclick="setProjectCategory('${cat}')" class="px-4 py-2 rounded-xl text-sm font-medium transition-all ${
+                    active
+                      ? 'bg-slate-900 text-white shadow-sm'
+                      : 'bg-white text-slate-700 border border-slate-200 hover:border-slate-300'
+                  }">${escapeHtml(cat)}</button>`;
+                })
+                .join('')}
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              ${filtered
+                .map(
+                  (p) => `
+                <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:border-teal-500/60 transition-all flex flex-col justify-between gap-5">
+                  <div class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-teal-50 text-teal-800 border border-teal-100">${escapeHtml(p.category)}</span>
+                      <span class="text-xs font-mono text-slate-500">${escapeHtml(p.period)}</span>
+                    </div>
+                    <div>
+                      <h2 class="text-xl font-bold text-slate-900">${escapeHtml(p.title)}</h2>
+                      <p class="text-sm font-medium text-slate-500 mt-0.5">${escapeHtml(p.subtitle)}</p>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed">${escapeHtml(p.summary)}</p>
+                    <ul class="space-y-2">
+                      ${p.highlights
+                        .map(
+                          (pt) =>
+                            `<li class="flex items-start gap-2 text-sm text-slate-700"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i><span>${escapeHtml(
+                              pt
+                            )}</span></li>`
+                        )
+                        .join('')}
+                    </ul>
+                    ${
+                      p.metrics && p.metrics.length
+                        ? `<div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-1">${p.metrics
+                            .map(
+                              (m) =>
+                                `<div class="bg-slate-50 border border-slate-200/70 rounded-xl px-3 py-2"><p class="text-[11px] text-slate-500">${escapeHtml(
+                                  m.label
+                                )}</p><p class="text-xs sm:text-sm font-bold text-slate-900 mt-0.5">${escapeHtml(m.value)}</p></div>`
+                            )
+                            .join('')}</div>`
+                        : ''
+                    }
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex flex-wrap gap-1.5">
+                      ${p.tools.map((t) => `<span class="text-xs px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700">${escapeHtml(t)}</span>`).join('')}
+                    </div>
+                    <div class="flex items-center gap-2 ml-auto">
+                      <button onclick="openProjectModal('${p.id}')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-300 text-slate-800 text-xs sm:text-sm font-semibold hover:bg-slate-50 transition-colors">
+                        <i data-lucide="folder-open" class="w-3.5 h-3.5 text-slate-600"></i>
+                        <span>Details</span>
+                      </button>
+                      ${
+                        p.liveUrl
+                          ? `<a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 transition-colors"><span>${escapeHtml(
+                              p.liveLabel || 'Live Link'
+                            )}</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>`
+                          : ''
+                      }
+                    </div>
+                  </div>
+                </article>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderExperience() {
+        return `
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+            <div class="space-y-3">
+              <p class="text-xs font-mono uppercase tracking-widest text-teal-700 font-semibold">Practical Training &amp; Internship History</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Experience</h1>
+              <p class="text-base text-slate-600 max-w-3xl leading-relaxed">
+                Verified corporate training in US Taxation and hands-on accounting, GST/ITR compliance, and ledger verification experience.
+              </p>
+            </div>
+            <div class="space-y-6">
+              ${DATA.experiences
+                .map(
+                  (exp) => `
+                <article class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-5">
+                  <div class="flex flex-col md:flex-row md:items-start justify-between gap-4 border-b border-slate-100 pb-5">
+                    <div class="space-y-1.5">
+                      <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-teal-700 font-semibold">
+                        <i data-lucide="briefcase" class="w-4 h-4"></i>
+                        <span>${escapeHtml(exp.organization)}</span>
+                      </div>
+                      <h2 class="text-xl sm:text-2xl font-bold text-slate-900">${escapeHtml(exp.role)}</h2>
+                      <div class="flex flex-wrap items-center gap-4 text-sm text-slate-500 pt-1">
+                        <span class="inline-flex items-center gap-1.5"><i data-lucide="calendar" class="w-4 h-4 text-slate-400"></i><span>${escapeHtml(exp.period)}</span></span>
+                        <span class="inline-flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4 text-slate-400"></i><span>${escapeHtml(exp.location)}</span></span>
+                      </div>
+                    </div>
+                    ${
+                      exp.certificateNote
+                        ? `<div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-teal-50 border border-teal-100 text-teal-900 text-xs font-medium self-start"><i data-lucide="file-check-2" class="w-4 h-4 text-teal-700 shrink-0"></i><span>${escapeHtml(
+                            exp.certificateNote
+                          )}</span></div>`
+                        : ''
+                    }
+                  </div>
+                  <ul class="space-y-3">
+                    ${exp.highlights
+                      .map(
+                        (h) =>
+                          `<li class="flex items-start gap-3 text-sm sm:text-base text-slate-700"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-1"></i><span class="leading-relaxed">${escapeHtml(
+                            h
+                          )}</span></li>`
+                      )
+                      .join('')}
+                  </ul>
+                  <div class="pt-2 flex flex-wrap gap-2">
+                    ${exp.skills.map((s) => `<span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">${escapeHtml(s)}</span>`).join('')}
+                  </div>
+                </article>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderSkills() {
+        const icons = ['calculator', 'bar-chart-3', 'cpu', 'briefcase'];
+        return `
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+            <div class="space-y-3 max-w-3xl">
+              <p class="text-xs font-mono uppercase tracking-widest text-teal-700 font-semibold">Core Competencies</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Technical, Financial &amp; Analytical Skills</h1>
+              <p class="text-base text-slate-600 leading-relaxed">
+                Structured across corporate finance, taxation, business intelligence reporting, statistical tools, and workflow automation.
+              </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              ${DATA.skillGroups
+                .map(
+                  (g, idx) => `
+                <section class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm space-y-5">
+                  <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700 shrink-0">
+                      <i data-lucide="${icons[idx % icons.length]}" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <h2 class="text-lg font-bold text-slate-900">${escapeHtml(g.category)}</h2>
+                      <p class="text-sm text-slate-500 mt-0.5">${escapeHtml(g.description)}</p>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap gap-2">
+                    ${g.skills.map((s) => `<span class="px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-800 text-sm font-medium">${escapeHtml(s)}</span>`).join('')}
+                  </div>
+                </section>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderAchievements() {
+        const iconMap = { Competition: 'trophy', Leadership: 'users', Research: 'book-open' };
+        return `
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+            <div class="space-y-3">
+              <p class="text-xs font-mono uppercase tracking-widest text-teal-700 font-semibold">Recognition, Leadership &amp; Publications</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Achievements &amp; Extracurricular Leadership</h1>
+              <p class="text-base text-slate-600 max-w-3xl leading-relaxed">
+                Business pitch competition honors, intercollegiate management fest leadership, community social research, and peer-reviewed publications.
+              </p>
+            </div>
+            <div class="space-y-5">
+              ${DATA.achievements
+                .map(
+                  (item) => `
+                <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col sm:flex-row items-start gap-5">
+                  <div class="w-11 h-11 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700 shrink-0">
+                    <i data-lucide="${iconMap[item.category] || 'award'}" class="w-5 h-5"></i>
+                  </div>
+                  <div class="space-y-2 flex-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <span class="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700">${escapeHtml(item.category)}</span>
+                      <span class="text-xs font-mono text-slate-500">${escapeHtml(item.year)}</span>
+                    </div>
+                    <h2 class="text-lg sm:text-xl font-bold text-slate-900">${escapeHtml(item.title)}</h2>
+                    <p class="text-sm font-medium text-teal-700">${escapeHtml(item.organization)}</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">${escapeHtml(item.description)}</p>
+                    ${
+                      item.link
+                        ? `<div class="pt-1"><a href="${escapeHtml(item.link.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 hover:text-teal-800"><span>${escapeHtml(
+                            item.link.label
+                          )}</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i></a></div>`
+                        : ''
+                    }
+                  </div>
+                </article>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      function copyText(text, btnId) {
+        navigator.clipboard.writeText(text);
+        const btn = document.getElementById(btnId);
+        if (btn) {
+          btn.innerHTML = '<span class="text-xs font-semibold text-teal-700">Copied</span>';
+          setTimeout(() => {
+            btn.innerHTML = '<i data-lucide="copy" class="w-4 h-4"></i>';
+            lucide.createIcons();
+          }, 1800);
+        }
+      }
+
+      function handleContactSubmit(e) {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value;
+        const email = document.getElementById('contact-email').value;
+        const subject = document.getElementById('contact-subject').value || 'Portfolio Inquiry';
+        const message = document.getElementById('contact-message').value;
+        const mailto = `mailto:${DATA.profile.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+          'Name: ' + name + '\nEmail: ' + email + '\n\n' + message
+        )}`;
+        window.location.href = mailto;
+      }
+
+      function renderContact() {
+        return `
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+            <div class="space-y-3 max-w-3xl">
+              <p class="text-xs font-mono uppercase tracking-widest text-teal-700 font-semibold">Direct Contact</p>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Let&apos;s Connect</h1>
+              <p class="text-base text-slate-600 leading-relaxed">
+                Reach out directly via email, phone, or LinkedIn for roles and discussions in Finance, FP&amp;A, Business Analytics, and Process Automation.
+              </p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+              <div class="lg:col-span-2 space-y-4">
+                <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-4">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-start gap-3">
+                      <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700 shrink-0"><i data-lucide="mail" class="w-5 h-5"></i></div>
+                      <div>
+                        <p class="text-xs font-mono uppercase text-slate-400">Email</p>
+                        <a href="mailto:${DATA.profile.email}" class="text-sm font-semibold text-slate-900 hover:text-teal-700 break-all">${DATA.profile.email}</a>
+                      </div>
+                    </div>
+                    <button id="copy-email-btn" onclick="copyText('${DATA.profile.email}', 'copy-email-btn')" title="Copy email" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-slate-900"><i data-lucide="copy" class="w-4 h-4"></i></button>
+                  </div>
+                  <div class="border-t border-slate-100 pt-4 flex items-start justify-between gap-3">
+                    <div class="flex items-start gap-3">
+                      <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700 shrink-0"><i data-lucide="phone" class="w-5 h-5"></i></div>
+                      <div>
+                        <p class="text-xs font-mono uppercase text-slate-400">Mobile</p>
+                        <a href="tel:+917676849776" class="text-sm font-semibold text-slate-900 hover:text-teal-700">${DATA.profile.phone}</a>
+                      </div>
+                    </div>
+                    <button id="copy-phone-btn" onclick="copyText('${DATA.profile.phone}', 'copy-phone-btn')" title="Copy phone" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-slate-900"><i data-lucide="copy" class="w-4 h-4"></i></button>
+                  </div>
+                  <div class="border-t border-slate-100 pt-4 flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700 shrink-0"><i data-lucide="linkedin" class="w-5 h-5"></i></div>
+                    <div>
+                      <p class="text-xs font-mono uppercase text-slate-400">LinkedIn</p>
+                      <a href="${DATA.profile.linkedin}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:text-teal-800"><span>linkedin.com/in/manoj-kumar-35938b2b8</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i></a>
+                    </div>
+                  </div>
+                  <div class="border-t border-slate-100 pt-4 flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-teal-700 shrink-0"><i data-lucide="map-pin" class="w-5 h-5"></i></div>
+                    <div>
+                      <p class="text-xs font-mono uppercase text-slate-400">Location</p>
+                      <p class="text-sm font-semibold text-slate-900">${DATA.profile.location}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <form onsubmit="handleContactSubmit(event)" class="lg:col-span-3 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-5">
+                <h2 class="text-lg font-bold text-slate-900">Send a Direct Message</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1.5">
+                    <label class="text-xs font-semibold uppercase tracking-wider text-slate-600">Your Name</label>
+                    <input id="contact-name" type="text" required placeholder="Enter your name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-teal-600" />
+                  </div>
+                  <div class="space-y-1.5">
+                    <label class="text-xs font-semibold uppercase tracking-wider text-slate-600">Your Email</label>
+                    <input id="contact-email" type="email" required placeholder="name@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-teal-600" />
+                  </div>
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs font-semibold uppercase tracking-wider text-slate-600">Subject</label>
+                  <input id="contact-subject" type="text" required placeholder="Opportunity / Project Discussion" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-teal-600" />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs font-semibold uppercase tracking-wider text-slate-600">Message</label>
+                  <textarea id="contact-message" rows="4" required placeholder="Write your message..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-teal-600"></textarea>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-slate-400">Opens your default mail client addressed to ${DATA.profile.email}</span>
+                  <button type="submit" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    <span>Compose Email</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderPagination() {
+        const container = document.getElementById('page-pagination');
+        const idx = DATA.navItems.findIndex((n) => n.id === state.currentPage);
+        if (idx === -1) {
+          container.innerHTML = '';
+          return;
+        }
+        const prev = idx > 0 ? DATA.navItems[idx - 1] : null;
+        const next = idx < DATA.navItems.length - 1 ? DATA.navItems[idx + 1] : null;
+        container.innerHTML = `
+          <div class="border-t border-slate-200 pt-6 flex items-center justify-between gap-4">
+            ${
+              prev
+                ? `<button onclick="navigateTo('${prev.id}')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 text-sm font-medium hover:border-slate-300 hover:text-slate-900 transition-colors"><i data-lucide="arrow-left" class="w-4 h-4"></i><span>${escapeHtml(
+                    prev.label
+                  )}</span></button>`
+                : '<div></div>'
+            }
+            ${
+              next
+                ? `<button onclick="navigateTo('${next.id}')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 text-sm font-medium hover:border-teal-500 hover:text-teal-700 transition-colors"><span>Next: ${escapeHtml(
+                    next.label
+                  )}</span><i data-lucide="arrow-right" class="w-4 h-4"></i></button>`
+                : '<div></div>'
+            }
+          </div>
+        `;
+      }
+
+      function openResumeModal() {
+        const target = document.getElementById('printable-resume');
+        target.innerHTML = `
+          <header class="border-b-2 border-slate-900 pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+              <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">${escapeHtml(DATA.profile.name)}</h1>
+              <p class="text-sm font-semibold text-teal-700 mt-0.5">${escapeHtml(DATA.profile.headlineRole)}</p>
+            </div>
+            <div class="text-xs text-slate-600 sm:text-right space-y-0.5">
+              <p>${escapeHtml(DATA.profile.phone)} &bull; ${escapeHtml(DATA.profile.email)}</p>
+              <p>${escapeHtml(DATA.profile.location)}</p>
+              <p class="text-teal-700 break-all">${escapeHtml(DATA.profile.linkedin)}</p>
+            </div>
+          </header>
+          <section class="space-y-1.5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-1">Professional Summary</h2>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${escapeHtml(DATA.profile.summary)}</p>
+          </section>
+          <section class="space-y-1.5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-1">Skills</h2>
+            <div class="space-y-1 text-xs sm:text-sm text-slate-700">
+              ${DATA.skillGroups
+                .map((g) => `<p><strong class="text-slate-900">${escapeHtml(g.category)}:</strong> ${escapeHtml(g.skills.join(', '))}.</p>`)
+                .join('')}
+            </div>
+          </section>
+          <section class="space-y-2.5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-1">Experience</h2>
+            ${DATA.experiences
+              .map(
+                (exp) => `
+              <div class="space-y-1">
+                <div class="flex flex-wrap justify-between gap-2 font-semibold text-slate-900 text-xs sm:text-sm">
+                  <span>${escapeHtml(exp.role)} | ${escapeHtml(exp.organization)}</span>
+                  <span class="font-mono text-xs text-slate-600">${escapeHtml(exp.period)}</span>
+                </div>
+                <ul class="list-disc pl-5 space-y-0.5 text-xs sm:text-sm text-slate-700">
+                  ${exp.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
+                </ul>
+              </div>
+            `
+              )
+              .join('')}
+          </section>
+          <section class="space-y-2.5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-1">Projects &amp; Simulations</h2>
+            <div class="space-y-2.5">
+              ${DATA.projects
+                .map(
+                  (p) => `
+                <div class="space-y-0.5">
+                  <div class="flex flex-wrap justify-between gap-2">
+                    <span class="font-bold text-slate-900 text-xs sm:text-sm">${escapeHtml(p.title)}</span>
+                    ${p.liveUrl ? `<a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="text-xs text-teal-700 underline break-all">${escapeHtml(p.liveUrl)}</a>` : ''}
+                  </div>
+                  <ul class="list-disc pl-5 space-y-0.5 text-xs text-slate-700">
+                    ${p.highlights.slice(0, 2).map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
+                  </ul>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+          </section>
+          <section class="space-y-2">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-1">Education</h2>
+            ${DATA.education
+              .map(
+                (edu) =>
+                  `<div class="flex flex-wrap justify-between gap-2 text-xs sm:text-sm"><div><span class="font-bold text-slate-900">${escapeHtml(
+                    edu.degree
+                  )}</span> (${escapeHtml(edu.period)})<span class="text-slate-600"> &mdash; ${escapeHtml(edu.institution)}, ${escapeHtml(
+                    edu.location
+                  )}</span></div><span class="font-semibold text-slate-900">${escapeHtml(edu.score)}</span></div>`
+              )
+              .join('')}
+          </section>
+          <section class="space-y-1.5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-1">Research Papers</h2>
+            <ol class="list-decimal pl-5 space-y-1 text-xs text-slate-700">
+              ${DATA.researchPapers
+                .map(
+                  (paper) =>
+                    `<li>${escapeHtml(paper.title)} <a href="${escapeHtml(paper.url)}" target="_blank" rel="noopener noreferrer" class="text-teal-700 underline">(${escapeHtml(
+                      paper.url
+                    )})</a></li>`
+                )
+                .join('')}
+            </ol>
+          </section>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <section class="space-y-1.5">
+              <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-1">Certifications</h2>
+              <ul class="list-disc pl-5 space-y-0.5 text-xs text-slate-700">
+                ${DATA.certifications.map((c) => `<li>${escapeHtml(c.title)} (${escapeHtml(c.issuer)})</li>`).join('')}
+              </ul>
+            </section>
+            <section class="space-y-1.5">
+              <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-1">Leadership &amp; Languages</h2>
+              <ul class="list-disc pl-5 space-y-0.5 text-xs text-slate-700">
+                ${DATA.achievements.slice(0, 3).map((a) => `<li>${escapeHtml(a.title)}</li>`).join('')}
+                <li><strong>Languages:</strong> ${escapeHtml(DATA.profile.languages.map((l) => l.language + ' (' + l.proficiency + ')').join(', '))}</li>
+              </ul>
+            </section>
+          </div>
+        `;
+        document.getElementById('resume-modal').classList.remove('hidden');
+        lucide.createIcons();
+      }
+
+      function closeResumeModal() {
+        document.getElementById('resume-modal').classList.add('hidden');
+      }
+
+      function renderApp() {
+        renderNav();
+        const main = document.getElementById('app-main');
+        switch (state.currentPage) {
+          case 'about':
+            main.innerHTML = renderAbout();
+            break;
+          case 'video-resume':
+            main.innerHTML = renderVideoResume();
+            break;
+          case 'projects':
+            main.innerHTML = renderProjects();
+            break;
+          case 'experience':
+            main.innerHTML = renderExperience();
+            break;
+          case 'skills':
+            main.innerHTML = renderSkills();
+            break;
+          case 'achievements':
+            main.innerHTML = renderAchievements();
+            break;
+          case 'contact':
+            main.innerHTML = renderContact();
+            break;
+          default:
+            main.innerHTML = renderHome();
+        }
+        renderPagination();
+        lucide.createIcons();
+      }
+
+      window.addEventListener('hashchange', () => {
+        state.currentPage = getRouteFromHash();
+        renderApp();
+      });
+
+      state.currentPage = getRouteFromHash();
+      renderApp();
+    </script>
+  </body>
+</html>
